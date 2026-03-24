@@ -1,0 +1,6 @@
+{"sessionId":"a0b977","runId":"post-fix","hypothesisId":"hyp1","location":"src/main.rs:26","message":"run entry","data":{"ignore_case":false,"query_len":2,"contents_len":221},"timestamp":1774328999705}
+{"sessionId":"a0b977","runId":"post-fix","hypothesisId":"hyp3","location":"src/main.rs:39","message":"case_sensitive branch selected","data":{},"timestamp":1774328999705}
+{"sessionId":"a0b977","runId":"post-fix","hypothesisId":"hyp4","location":"src/main.rs:47","message":"results computed","data":{"results_count":2},"timestamp":1774328999706}
+{"sessionId":"a0b977","runId":"post-fix","hypothesisId":"hyp1","location":"src/main.rs:26","message":"run entry","data":{"ignore_case":true,"query_len":2,"contents_len":221},"timestamp":1774329001608}
+{"sessionId":"a0b977","runId":"post-fix","hypothesisId":"hyp2","location":"src/main.rs:31","message":"ignore_case branch selected","data":{},"timestamp":1774329001608}
+{"sessionId":"a0b977","runId":"post-fix","hypothesisId":"hyp4","location":"src/main.rs:47","message":"results computed","data":{"results_count":4},"timestamp":1774329001608}
